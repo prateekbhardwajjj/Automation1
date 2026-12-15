@@ -1,0 +1,8 @@
+docxcompose==1.4.0
+gspread==6.2.1
+pandas==2.3.3
+protobuf==6.33.2
+pyautogui==0.9.54
+pyperclip==1.11.0
+python_docx==1.2.0
+pywin32==311

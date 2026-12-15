@@ -9,8 +9,9 @@ STEPP2 = "step2_clean_top.py"
 STEPP3 = "step3_clean_bottom.py"
 STEPP4 = "step4_align_soft_enter.py"
 STEPP5 = "step5_align_misaligned.py"
+STEPP6 = "step6_align_misaligned2.py"
 
-STEPS = [STEPP1,STEPP2, STEPP3, STEPP4, STEPP5]
+STEPS = [STEPP1,STEPP2, STEPP3, STEPP4, STEPP5, STEPP6]
 
 
 def run_step(script_name):
